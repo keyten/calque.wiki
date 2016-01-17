@@ -1,7 +1,7 @@
 Welcome to the calque wiki!
 
-# Changelog (comparing with grimalschi's calque):
- - Multiline comments (start and end using ###).
+## Changelog (comparing with grimalschi's calque):
+ - Multiline comments (start and end using `###`).
  - Drag&drop API support.
  - The text is saving on exit & loading on entering.
  - Configuration (`#number bignumber`, `#precision 50` for ex.)
