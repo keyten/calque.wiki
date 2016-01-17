@@ -5,7 +5,7 @@ Welcome to the calque wiki!
  - Drag&drop API support.
  - The text is saving on exit & loading on entering.
  - Configuration (`#number bignumber`, `#precision 50` for ex.)
- - Styles (`#number default`, `#number monokai`).
+ - Styles (`#style default`, `#style monokai`).
  - Fixed [the bug](https://github.com/keyten/calque/commit/4c5c8adedcde9ed36eeed4a7144b048f7fb85d6a) with cloning custom objects.
  - `der(fn, point, [delta])`, `int(fn, a, b, [delta])` functions.
  - `Set` class.
